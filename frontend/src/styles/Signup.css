@@ -1,0 +1,274 @@
+/* Base Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.auth-page {
+    display: flex;
+width: 100%;
+  min-height: 100vh;
+  background: var(--bg);
+  transition: background 0.3s ease, color 0.3s ease;
+  font-family: 'Inter', sans-serif;
+}
+
+.auth-page.light {
+  --bg: #f8fafc;
+  --text: #1e293b;
+  --card: #ffffff;
+  --border: #e2e8f0;
+  --primary: #2563eb;
+}
+
+.auth-page.dark {
+  --bg: #0f172a;
+  --text: #f1f5f9;
+  --card: #1e293b;
+  --border: #334155;
+  --primary: #3b82f6;
+}
+
+/* Container Layout */
+.auth-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;  /* two equal halves */
+  width: 100%;
+  height: 100vh;                   /* full viewport height */
+}
+
+/* Left Visual Section */
+.auth-visual {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #2563eb, #60a5fa);
+  padding: 3rem;
+}
+.auth-visual h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-top: 1.5rem;
+}
+
+.auth-visual p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+  margin-top: 0.5rem;
+  text-align: center;
+}
+
+.floating-elements {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.floating-card {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 1rem;
+  border-radius: 1rem;
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Right Form Section */
+.auth-form-container {
+  padding: 3rem 2.5rem;
+  color: var(--text);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.auth-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.auth-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--primary);
+  text-decoration: none;
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.theme-toggle {
+  background: none;
+  border: none;
+  color: var(--text);
+  cursor: pointer;
+}
+
+.auth-form h1 {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.auth-subtitle {
+  font-size: 0.95rem;
+  margin: 0.5rem 0 2rem;
+  color: #64748b;
+}
+
+/* Form Fields */
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-weight: 600;
+}
+
+.input-wrapper {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  overflow: hidden;
+  background: var(--card);
+}
+
+.input-wrapper input {
+  flex: 1;
+  padding: 0.8rem 0.8rem 0.8rem 2.5rem;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: var(--text);
+  font-size: 0.95rem;
+}
+
+.input-icon {
+  position: absolute;
+  margin-left: 0.8rem;
+  color: #94a3b8;
+}
+
+.password-toggle {
+  background: none;
+  border: none;
+  padding: 0 0.8rem;
+  color: #94a3b8;
+  cursor: pointer;
+}
+
+.password-hint {
+  font-size: 0.8rem;
+  color: #94a3b8;
+  margin-top: 0.3rem;
+}
+
+/* Terms Checkbox */
+.checkbox-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+  margin-bottom: 1.2rem;
+}
+
+.checkbox-wrapper a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+.checkbox-wrapper input {
+  accent-color: var(--primary);
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.9rem 1rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-full {
+  width: 100%;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: #fff;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+}
+
+.btn-google {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 0.6rem;
+  background: #fff;
+  color: #1e293b;
+  border: 1px solid #e2e8f0;
+}
+
+.btn-google:hover {
+  background: #f1f5f9;
+}
+
+.divider {
+  text-align: center;
+  margin: 1.5rem 0;
+  position: relative;
+}
+
+.divider span {
+  background: var(--card);
+  padding: 0 1rem;
+  color: #94a3b8;
+}
+
+.divider::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background: var(--border);
+  z-index: -1;
+}
+
+.auth-switch {
+  text-align: center;
+  font-size: 0.9rem;
+  margin-top: 1.2rem;
+}
+
+.auth-switch a {
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .auth-container {
+    grid-template-columns: 1fr;
+  }
+
+  .auth-visual {
+    display: none;
+  }
+}
